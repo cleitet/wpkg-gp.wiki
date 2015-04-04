@@ -1,5 +1,3 @@
-![http://wpkg-gp.googlecode.com/svn/wiki/images/bootup-windows-7-small.png](http://wpkg-gp.googlecode.com/svn/wiki/images/bootup-windows-7-small.png)
-
 Many want to run [WPKG](http://wpkg.org) at boot up, before user logon, and want their users to get some status information. This has traditionally been done either by running WPKG as a [Group Policy Script](http://wpkg.org/WPKG_with_Active_Directory), or by running the WPKG project's [WPKG Client](http://wpkg.org/WPKG_Client). The first has several limitations, the second [does not support delayed logon on Windows >= Vista](http://wpkg.org/Screenshots#Windows_Vista) due to [new security features in Windows](http://www.microsoft.com/whdc/system/sysinternals/Session0Changes.mspx).
 
 ### How does it work? ###
