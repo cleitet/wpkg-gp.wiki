@@ -1,4 +1,4 @@
-[![Download](https://doc-00-54-docs.googleusercontent.com/docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/bkmrnk895dmmnd0qccf91i5rcgdde3no/1430128800000/06053922198284762955/*/0B9Eadi-crzpORVJYcUVmR3JQeTQ?e=download)](https://drive.google.com/folderview?id=0B9Eadi-crzpOVEtTM01aYm5YNm8&usp=drive_web)
+[![Download](https://lh5.googleusercontent.com/Bfk-vzC-TEMjXIPTU2HcFOMgZhi8OBBwS2kFr-Ucx5pUi-Yn51emwrBPKSYChIsQ7cU9fA=w1342-h561)](https://drive.google.com/folderview?id=0B9Eadi-crzpOVEtTM01aYm5YNm8&usp=drive_web)
 
 Many want to run [WPKG](http://wpkg.org) at boot up, before user logon, and want their users to get some status information. This has traditionally been done either by running WPKG as a [Group Policy Script](http://wpkg.org/WPKG_with_Active_Directory), or by running the WPKG project's [WPKG Client](http://wpkg.org/WPKG_Client). The first has several limitations, the second [does not support delayed logon on Windows >= Vista](http://wpkg.org/Screenshots#Windows_Vista) due to [new security features in Windows](http://www.microsoft.com/whdc/system/sysinternals/Session0Changes.mspx).
 
@@ -176,4 +176,3 @@ We are proud to present to you an initial release of both the source code and ms
 Please note that this is the _initial_ release, so most likely you will run into some issues. Please notify us about these via the [Issue Tracking interface](http://code.google.com/p/wpkg-gp/issues/list)
 
 ---
-
