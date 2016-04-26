@@ -15,11 +15,11 @@ The process is quite easy. If you ever have used WPKG and, it should be pretty s
   * If you use Group Policies on _Windows >= Vista_ Turn on verbose startup and shutdown messages (See below for Howto). This is done automatically by the installer, but may be overridden by your Group Policies if you are in a domain environment.
   * Install all wpkg-gp-versionnumber`_`[x86|x64].exe on the computers, see below for information on how to automate this.
   * In the "Path to Wpkg.js" dialog, you provide the path to wpkg.js. These settings are read from your current settings. Be sure to use an UNC path if it is located on the network, as no drives are mapped when GPE's are run. If the path to wpkg.js contains spaces, or an environment variable contain you need to enclose it in "'s. E.g.: "%SOFTWARE%\wpkg.js" /parameters
-> > ![http://wpkg-gp.googlecode.com/svn/wiki/images/setup-wpkg-path.png](http://wpkg-gp.googlecode.com/svn/wiki/images/setup-wpkg-path.png)
+> > ![http://i.imgur.com/R6N03bY.png](http://i.imgur.com/R6N03bY.png)
   * In the "Group Policy Settings" dialog, you can enable Wpkg-GP via Local Group Policies. This will make Wpkg-GP run in a non-domain environment as well. This will normally be what you want in most circumstances, even if you are in a domain environment, as it requires minimal post setup configuration. See [Wpkg-GP via Domain Group Policies](Configuring.md) if you want to configure Wpkg-GP via Domain Group Policies instead.
 > > ![http://wpkg-gp.googlecode.com/svn/wiki/images/setup-gp-settings.png](http://wpkg-gp.googlecode.com/svn/wiki/images/setup-gp-settings.png)
   * In the "Network user name and password" dialog, you can either leave it as it is, to make the WPKG-GP service connect to the network as the _NT AUTHORITY\SYSTEM_ user (the computer account) to execute wpkg.js and the different installers, or add the credentials of a network user here. For more information on how this works, see the NetworkUser wiki page.
-> > ![http://wpkg-gp.googlecode.com/svn/wiki/images/setup-network-user.png](http://wpkg-gp.googlecode.com/svn/wiki/images/setup-network-user.png)
+> > ![http://i.imgur.com/35GoSzp.png](http://i.imgur.com/35GoSzp.png)
 
   * _If you want to configure WPKG-GP via domain policies_: Install the Administrative template feature only on your domain controllers.
 
@@ -126,7 +126,7 @@ This can either be done on via Local Group Policies (LGP) per computer, or via a
       * _Example:_ \\filesrv01\WPKG\wpkg.js or "cscript \\path\wpkg.js /myextraflags"
     * **WPKG Verbosity:** A number between 0 and 3. The greater the number, the more "chatty" messages will appear in your event log.
       * _Example:_ 1
-> > > > ![http://wpkg-gp.googlecode.com/svn/wiki/images/gpedit-xp-wpkg-adm.png](http://wpkg-gp.googlecode.com/svn/wiki/images/gpedit-xp-wpkg-adm.png)
+> > > > ![http://i.imgur.com/OlW2bCc.png](http://i.imgur.com/OlW2bCc.png)
     * **Maximum number of consecutive reboots**
 
 **NOTE:** The ADMX file is updated with each release, so make sure you use the latest for your Group Policies.
