@@ -25,6 +25,7 @@ The process is quite easy. If you ever have used WPKG and, it should be pretty s
 
 ## Unattended/Silent installation ##
 WPKG-GP supports the following switches:
+
 | Switch | Function                             | Example |
 |:-------|:-------------------------------------|:--------|
 | /S     | Silent                               | /S      |
